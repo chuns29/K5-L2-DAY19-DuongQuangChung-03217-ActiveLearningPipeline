@@ -28,7 +28,7 @@ Dùng số ảnh trong `selections/roundN.txt` làm mẫu số. Lấy số box t
 
 | Vòng | Số ảnh đã duyệt / số ảnh được chọn | Số box giữ / chỉnh / đổi lớp / thêm / xóa | ID ảnh bất định tiêu biểu và vì sao model phân vân |
 |---|---:|---|---|
-| round1 | … | … | … |
+| round1 | 15 / 15 | 51 / 5 / 1 / 12 / 6 | `d19_243.jpg` (điểm 0,9122): nhiều xe và bóng râm; `d19_093.jpg`: xe buýt bị gợi ý thành truck; `d19_177.jpg`: xe đỗ sát nhau bị gộp box. AI hỗ trợ rà toàn ảnh, giữ box đúng và sửa các lỗi theo guideline. |
 | round2 | … | … | … |
 
 Nếu đã hoàn thành vòng 3, thêm một dòng vào bảng.
