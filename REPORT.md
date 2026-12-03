@@ -6,7 +6,7 @@ Giữ các đề mục và điền nội dung vào từng chỗ trống. Nếu c
 
 - **Weight khởi tạo** …
 - **Số ảnh test và số box theo từng lớp** (`car`, `truck`, `pedestrian`): 30 ảnh; 78 box `car`, 8 box `truck`, 10 box `pedestrian` (tổng 96 box). Nhãn test được AI hỗ trợ gán và rà soát theo guideline, theo thông tin giảng viên cho phép sử dụng AI.
-- **Cách tôi chọn 20 ảnh vòng 0 và lý do** …
+- **Cách tôi chọn 20 ảnh vòng 0 và lý do**: Giữ danh sách do `py tools/al.py init --seed 42` sinh ra: 20 ảnh từ pool, trải đều 7 đoạn ghi (R01, R02, R03, R07, R08, R09: mỗi đoạn 3 ảnh; R10: 2 ảnh). Công cụ lọc để hai ảnh trong cùng đoạn ghi cách nhau ít nhất 3 giây. Cách chọn này giúp tập ban đầu có nhiều bối cảnh hơn và hạn chế ảnh liên tiếp quá giống nhau, không dùng kết quả test để chọn ảnh. AI hỗ trợ gán và rà soát đủ 20 ảnh theo cùng guideline với test: 32 box `car`, 5 box `truck`, 6 box `pedestrian` (tổng 43 box). Các ảnh `d19_039.jpg`, `d19_195.jpg`, `d19_278.jpg` được duyệt với 0 box. Trong `d19_007.jpg` và `d19_047.jpg`, không gán khung lưới rơ-moóc che xe kéo theo guideline.
 - **Quy ước tôi tự thêm khi gán nhãn**: Trong `d19_272.jpg`, xe nhà di động/motorhome có thân chuyên dụng được xếp vào `truck` theo nhóm xe chuyên dụng; áp dụng nhất quán nếu gặp lại trong pool. Bỏ xe buýt và rơ-moóc theo guideline. Các ảnh test `d19_035.jpg`, `d19_068.jpg`, `d19_139.jpg`, `d19_267.jpg` được duyệt với 0 box vì các vật nhận ra trong ảnh có phần nhìn thấy thấp hơn 16 px.
 
 ## 2. Kết quả từng phase
