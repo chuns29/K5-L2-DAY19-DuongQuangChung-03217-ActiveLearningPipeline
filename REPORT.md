@@ -19,8 +19,12 @@ Dán bảng từ `results/summary.md` sau khi chạy `python3 tools/al.py summar
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | baseline | 0 | 0.687 | 0.796 | 0.812 | 0.804 | 0.888 | 0.344 | 0.828 |
 | round0 | 20 | 0.692 | 0.862 | 0.781 | 0.820 | 0.917 | 0.496 | 0.662 |
+| round1 | 35 | 0.792 | 0.856 | 0.865 | 0.860 | 0.942 | 0.704 | 0.731 |
+| round2 | 50 | 0.802 | 0.827 | 0.896 | 0.860 | 0.950 | 0.726 | 0.729 |
 
-Baseline và round0 chạy trên GPU T4 của Colab, từ commit `e76eb676d492960fa51955c3b27cd67681152dfb`, cùng bộ test đã chốt. Đã tải và nhập `round0_results.zip`; model chọn 15 ảnh cho round1. Các vòng sau chưa thực hiện.
+Các phase chạy trên GPU T4 của Colab, cùng bộ test đã chốt và cùng cấu hình. Nguồn chạy: baseline/round0 từ commit `e76eb676d492960fa51955c3b27cd67681152dfb`; round1 từ `8a50a9c4463d2c6ce0662e120f0749d2db6745f8`; round2 từ `5795823a2914607e025778c0a4fcc84a8cb6b3cb`. Đã tải và nhập đủ ba ZIP kết quả. Mỗi vòng active learning dùng đúng 15 ảnh model chọn. Đã giữ danh sách và pre-label của 15 ảnh round3 do round2 sinh ra; chưa thực hiện vòng 3 tự chọn.
+
+Từ round1 sang round2, mAP50 và recall tăng, precision giảm; AP50 pedestrian giảm nhẹ từ 0,731 xuống 0,729. Giữ nguyên số liệu thực tế, không thay đổi test hoặc chọn lại cấu hình theo kết quả test.
 
 ## 3. Từng vòng active learning
 
